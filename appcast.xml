@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>KPI Preflight</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 10 Dec 2026 12:04:06 -0800</pubDate>
+            <sparkle:version>20261210.1203</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/sagehumphries/KPIPreflight-releases/releases/download/v1.0.0/KPIPreflight-1.0.0.zip" length="1973585" type="application/octet-stream" sparkle:edSignature="fUHl5ecE5ThN4nCF7ODmPBz0/V3gM+YvfODIfJZIN8jmoM26jsK3aSliPt4eq2wX3lAbEnlFJLM4RjN04Iz+AA=="/>
+        </item>
+    </channel>
+</rss>
